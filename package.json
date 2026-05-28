@@ -29,6 +29,6 @@
   },
   "devDependencies": {
     "tape": "^4.5.1",
-    "tmp": "0.0.29"
+    "tmp": "0.2.6"
   }
 }
